@@ -1,3 +1,3 @@
 **Formação**
 
-[https://www.youtube.com/watch?v=IC_fz4c8PF8&list=PLjF5MBfgs4Pig6Cyq6hyu71YxqEL8C1FA&index=15](https://www.youtube.com/watch?v=IC_fz4c8PF8&list=PLjF5MBfgs4Pig6Cyq6hyu71YxqEL8C1FA&index=15) <br>
+[CURSO DE NOÇÃO DE GESTÃO DE SEGURANÇA](https://www.youtube.com/playlist?list=PLjF5MBfgs4Pig6Cyq6hyu71YxqEL8C1FA) <br>
