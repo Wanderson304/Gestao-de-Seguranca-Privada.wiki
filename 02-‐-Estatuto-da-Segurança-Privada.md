@@ -2,6 +2,10 @@
 
 [LEGISLAÇÃO POLÍCIA FEDERAL - ESTATUTO SEGURANÇA PRIVADA (LEI 14967/24)](https://www.youtube.com/watch?v=2u9WjZqGTAk) <br>
 [Lei 14967 de 2024 - Audio - Novo Estatuto Segurança Privada](https://www.youtube.com/watch?v=5fQJOLlA1m0) <br>
-[O Estatuto da Segurança Privada Vai Mudar sua Empresa para Sempre?](https://www.youtube.com/watch?v=ztCqtK8iMcQ) - ... <br>
+[O Estatuto da Segurança Privada Vai Mudar sua Empresa para Sempre?](https://www.youtube.com/watch?v=ztCqtK8iMcQ) [[BASE]] - ... <br>
+[Webinar - Novo Estatuto da Segurança Privada](https://www.youtube.com/watch?v=d3mdGfH9WLo) [[BASE]] <br>
+
+[Estatuto da Segurança Privada](https://rosegtreinamentos.net.br/curso/estatuto-da-seguranca-privada-675a1f9155c84?srsltid=AU7gw4Xr7Aix-B2ypCVY5Wmmex-xRIBpz7dwYR_cKxmeCIDAKQjGM1AJ) <br>
+[Material Gratuito - Regulamentação da Segurança Privada](https://www.jus21.com.br/conteudo/material-gratuito-regulamentacao-da-seguranca-privada) <br>
 
 
