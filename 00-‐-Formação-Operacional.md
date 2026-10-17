@@ -1,5 +1,7 @@
 **Formação Operacional**
 
+Associado a [Defesa Pessoal/ Defesa pessoal](https://github.com/Wanderson304/Seguranca-Pessoal/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-Defesa-pessoal) <br>
+
 0 - [CURSO DE NOÇÃO DE GESTÃO DE SEGURANÇA](https://www.youtube.com/playlist?list=PLjF5MBfgs4Pig6Cyq6hyu71YxqEL8C1FA) - OK <br>
 1 - [Curso Vigilante Lider](https://rosegcursos.eadplataforma.app/curso/vigilante-lider) <br>
 2 - [Curso  Supervisor de Segurança](https://www.provig.com.br/pt-br/cursos/supervisor-de-seguranca/) <br>
