@@ -13,10 +13,7 @@
 1 - [Pós-graduação em Gestão de Terceirização e Mão de obra](https://www.institutofocar.com.br/p%C3%B3s-gradua%C3%A7%C3%A3o-em-gest%C3%A3o-da-terceiriza%C3%A7%C3%A3o-e-m%C3%A3o-de-obra) <br>
 2 - [Pós-graduação em Engenharia e Gerenciamento da Manutenção](https://uniunica.edu.br/pos-graduacao/engenharias/engenharia-e-gerenciamento-de-manutencao-500-500) <br>
 
-
 **Anotações**
 
-Local onde a pós em Engenharia de Segurança Contra Incêndio deve ficar no linkedin 
-
-<img width="815" height="660" alt="image" src="https://github.com/user-attachments/assets/18c20572-aa0c-4165-97d0-66579fec688f" />
+????
 
