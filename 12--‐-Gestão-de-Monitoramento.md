@@ -6,6 +6,6 @@ Associado [Operação de CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/4.0
 2 - [Monitoramento de CFTV (Operação na prática)](https://www.udemy.com/course/monitoramento-de-cftv-operacao-na-pratica/?srsltid=AfmBOoo_aaAvLvAanWajh7__IHlKg86d1QqhWv2G9g_yY0bb-ZLz6G9P&couponCode=CP260518ALMXLD) <br>
 3 - [Curso completo de monitoramento e CFTV II](https://hotmart.com/pt-br/marketplace/produtos/curso-de-operador-de-monitoramento-e-cftv/C22036626U?sck=HOTMART_SITE&hotfeature=33&origin=creator-page) <br>3
 4 - [Supervisor de monitoramento: alarmes e imagens](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-de-monitoramento-alarmes-e-imagens_230/) - [[BASE]] <br>
-5 - [Supervisor de Monitoramento Eletrônico](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-de-monitoramento-eletronico_130/) <br>
+5 - [Supervisor de Monitoramento Eletrônico](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-de-monitoramento-eletronico_130/) - [[BASE]] <br>
 
 
