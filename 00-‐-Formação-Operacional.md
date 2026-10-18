@@ -3,6 +3,7 @@
 Associado a [Defesa Pessoal/ Defesa pessoal](https://github.com/Wanderson304/Seguranca-Pessoal/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-Defesa-pessoal) <br>
 
 0 - [CURSO DE NOÇÃO DE GESTÃO DE SEGURANÇA](https://www.youtube.com/playlist?list=PLjF5MBfgs4Pig6Cyq6hyu71YxqEL8C1FA) - OK <br>
+1.1 - [Curso teorico de vigilante](https://mapa-mental-vigilante.netlify.app/?utm_source=120252193148500364&utm_medium=120252193148520364&utm_campaign=120252193148510364&fbclid=PAb21jcAVBmaBleHRuA2FlbQEwAHBkb2YCYWRpZAGrOLzXnVgcc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnio4IS4fqghMgW6ZEkliaJnrfQqoI1THf-r2xPZbuQh9n8ChgGwFkFSeFBEw_aem_b072Cm603Jv5X3x9kB9ptg&utm_id=120252193148500364&utm_content=120252193148510364&utm_term=120252193148520364) - [[BASE]] <br>
 1 - [Curso Vigilante Lider](https://rosegcursos.eadplataforma.app/curso/vigilante-lider) <br>
 2 - [Curso  Supervisor de Segurança](https://www.provig.com.br/pt-br/cursos/supervisor-de-seguranca/) <br>
 3 - [Curso  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
