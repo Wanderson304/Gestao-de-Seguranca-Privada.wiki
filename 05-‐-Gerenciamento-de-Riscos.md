@@ -1,5 +1,6 @@
 **Gerenciamento de Riscos**
 
+Associado a [Gestao de Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [GSI Gestao de Risco/PGR](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/PGR) <br>
 Associado a [Matriz de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Mapa-de-Riscos) <br>
 
