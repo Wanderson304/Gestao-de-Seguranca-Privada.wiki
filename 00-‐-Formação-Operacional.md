@@ -12,3 +12,4 @@ Associado a [Defesa Pessoal/ Defesa pessoal](https://github.com/Wanderson304/Seg
 5.1 - [Supervisor de Segurança Privada – Liderança, Estratégia e Gestão Operacional](https://hotmart.com/pt-br/marketplace/produtos/supervisor-de-seguranca-privada-lideranca-estrategia-e-gestao-operacional/X98049098K) <br>
 5.2 - [Formação Supervisor de Segurança](https://escoladeseguranca.com.br/supervisao-de-seguranca/) - Regulamentado pela PF <br>
 5.3 - [O Gestor de Segurança e as Responsabilidades Trazidas pelo Estatuto da Segurança Privada](https://www.youtube.com/watch?v=N94l1Aw04yU) - [[BASE]] <br>
+5.4 - [Estudos avançados em Gestão de Segurança e Facilities](https://cursos.ibragesp.com.br/loja/catalogo/estudos-avancados-em-gestao-de-seguranca-e-facilities_225/) - [[BASE]] <br>
