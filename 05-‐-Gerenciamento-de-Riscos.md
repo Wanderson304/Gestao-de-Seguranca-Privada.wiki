@@ -4,3 +4,5 @@ Associado a [GSI Gestao de Risco/PGR](https://github.com/Wanderson304/GSI-Gestao
 
 Obs: foco em PGR (Programa de Gerenciamento  de Risco) <br>
 Obs: foco na ISO 31000 
+
+[Como elaborar um Programa de Gerenciamento de Riscos Ocupacionais](https://cursos.ibragesp.com.br/loja/catalogo/como-elaborar-um-programa-de-gerenciamento-de-riscos-ocupacionais_90/) <br>
