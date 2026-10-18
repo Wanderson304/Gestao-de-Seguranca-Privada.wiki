@@ -6,14 +6,15 @@ Associado a [Defesa Pessoal/ Defesa pessoal](https://github.com/Wanderson304/Seg
 1.1 - [Curso teorico de vigilante](https://mapa-mental-vigilante.netlify.app/?utm_source=120252193148500364&utm_medium=120252193148520364&utm_campaign=120252193148510364&fbclid=PAb21jcAVBmaBleHRuA2FlbQEwAHBkb2YCYWRpZAGrOLzXnVgcc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnio4IS4fqghMgW6ZEkliaJnrfQqoI1THf-r2xPZbuQh9n8ChgGwFkFSeFBEw_aem_b072Cm603Jv5X3x9kB9ptg&utm_id=120252193148500364&utm_content=120252193148510364&utm_term=120252193148520364) - [[BASE]] <br>
 1.2 - [Curso Vigilante Lider - Teórico](https://rosegcursos.eadplataforma.app/curso/vigilante-lider) <br>
 2 - [Curso  Supervisor de Segurança](https://www.provig.com.br/pt-br/cursos/supervisor-de-seguranca/) <br>
-3 - [Curso  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
 3 - [Curso  Elaboração de  Projetos e Plano de Segurança](https://rosegtreinamentos.net.br/curso/elaboracao-de-projetos-e-plano-de-seguranca) <br>
-4 - [Curso  Mesa de operações e controle operacional](https://cursos.ibragesp.com.br/loja/catalogo/mesa-de-operacoes-e-centro-de-controle-operacional_104/) <br>
-5 - [Gestão Remota de Operações](https://cursos.ibragesp.com.br/loja/catalogo/gestao-remota-de-operacoes_95/) <br>
 
 5.1 - [Supervisor de Segurança Privada – Liderança, Estratégia e Gestão Operacional](https://hotmart.com/pt-br/marketplace/produtos/supervisor-de-seguranca-privada-lideranca-estrategia-e-gestao-operacional/X98049098K) <br>
 5.2 - [Formação Supervisor de Segurança](https://escoladeseguranca.com.br/supervisao-de-seguranca/) - Regulamentado pela PF | Verificar onde fazer<br>
 5.3 - [O Gestor de Segurança e as Responsabilidades Trazidas pelo Estatuto da Segurança Privada](https://www.youtube.com/watch?v=N94l1Aw04yU) - [[BASE]] <br>
 5.4 - [Estudos avançados em Gestão de Segurança e Facilities](https://cursos.ibragesp.com.br/loja/catalogo/estudos-avancados-em-gestao-de-seguranca-e-facilities_225/) - [[BASE]] <br>
+
+4 - [Formação  Mesa de operações e controle operacional](https://cursos.ibragesp.com.br/loja/catalogo/mesa-de-operacoes-e-centro-de-controle-operacional_104/) <br>
+5 - [Formação Gestão Remota de Operações](https://cursos.ibragesp.com.br/loja/catalogo/gestao-remota-de-operacoes_95/) <br>
+3 - [Curso  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
 5.1 - [Formação Supervisor Operacional](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-operacional_231/) <br>
 5.5 - [Formação Coordenador Operacional](https://cursos.ibragesp.com.br/loja/catalogo/coordenador-operacional_234/) - [[BASE]] <br>
