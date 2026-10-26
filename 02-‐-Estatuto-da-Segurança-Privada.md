@@ -10,6 +10,10 @@
 [Estatuto da Segurança Privada](https://rosegtreinamentos.net.br/curso/estatuto-da-seguranca-privada-675a1f9155c84?srsltid=AU7gw4Xr7Aix-B2ypCVY5Wmmex-xRIBpz7dwYR_cKxmeCIDAKQjGM1AJ) <br>
 [Material Gratuito - Regulamentação da Segurança Privada](https://www.jus21.com.br/conteudo/material-gratuito-regulamentacao-da-seguranca-privada) <br>
 
+[Curso de Legislação para Segurança Privada](https://www.academyextensao.com.br/curso-de-extensao/legislacao-seguranca-privada/) <br>
+[Curso de Regulamentação de Empresa de Segrança Privada](https://regula.multicons.com.br/?utm_source=linkbio&utm_medium=bio&utm_campaign=academy&_gl=1*51ui4y*_ga*MTgwODc3MTQxMS4xNzkzMDM1NDI1*_ga_Y2KYRQ532L*czE3OTMwMzU0MjUkbzEkZzEkdDE3OTMwMzU2MDgkajMyJGwwJGgw) <br>
+[Curso como solictar a Carteira de Gestor de Segurança Privada](https://gestor.multicons.com.br/?_gl=1*1u1moi1*_ga*MTgwODc3MTQxMS4xNzkzMDM1NDI1*_ga_Y2KYRQ532L*czE3OTMwMzU0MjUkbzEkZzEkdDE3OTMwMzYxMTIkajI0JGwwJGgw&utm_source=linkbio&utm_medium=bio&utm_campaign=academy) <br>
+
 **Leis**
 
 [Lei 14967](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14967.htm) - [[BASE]] - Nova lei do Estatuto da Segurança `Privada<br>
