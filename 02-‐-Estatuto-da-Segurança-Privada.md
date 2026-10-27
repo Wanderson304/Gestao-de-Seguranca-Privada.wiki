@@ -17,6 +17,7 @@
 
 **Leis**
 
+[Lei 7.102](https://www.planalto.gov.br/ccivil_03/leis/l7102.htm) - Antiga, foi revogada <br>
 [Lei 14967](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14967.htm) - [[BASE]] - Nova lei do Estatuto da Segurança `Privada<br>
 
 **Decretos**
