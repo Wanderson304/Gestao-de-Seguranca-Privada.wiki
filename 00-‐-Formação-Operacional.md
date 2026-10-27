@@ -19,3 +19,9 @@ Associado a [CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/1.0-%E2%80%90-F
 10 - [Curso  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
 11 - [Formação Supervisor Operacional](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-operacional_231/) <br>
 12 - [Formação Coordenador Operacional](https://cursos.ibragesp.com.br/loja/catalogo/coordenador-operacional_234/) - [[BASE]] <br>
+
+**Outros**
+
+[O Que o Vigilante Pode e Não Pode Fazer por Lei | Responsabilidades Legais](https://www.youtube.com/watch?v=diD9sA3Pb3g&list=PLknsoi8wvUUIFWTIORkCHdTaJkrrbbGLW) <br>
+[Uso Progressivo da Força e Legítima Defesa: Até Onde o Vigilante Pode Ir](https://www.youtube.com/watch?v=0PP-ql3cJdY&list=PLknsoi8wvUUIFWTIORkCHdTaJkrrbbGLW&index=2) <br>
+[O MAIOR ERRO DO VIGILANTE NO RELACIONAMENTO COM O CLIENTE](https://www.youtube.com/watch?v=P02LsNnevTA&list=PLknsoi8wvUUIFWTIORkCHdTaJkrrbbGLW&index=4) <br>
