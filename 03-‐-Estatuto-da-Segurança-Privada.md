@@ -6,8 +6,8 @@
 [O Estatuto da Segurança Privada Vai Mudar sua Empresa para Sempre?](https://www.youtube.com/watch?v=ztCqtK8iMcQ) - [[BASE]] - OK <br>
 [LEI 14.967/24: COMO VAI SER O CONTROLE DA POLÍCIA FEDERAL](https://www.youtube.com/watch?v=Cg4szEQtr8A) - [[BASE]] - OK <br>
 [Webinar - Novo Estatuto da Segurança Privada](https://www.youtube.com/watch?v=d3mdGfH9WLo) - [[BASE]] - OK <br>
-[LEI 14.967/24 E DECRETO 13.012/26: ACABOU O VIGIA E O CONTROLADOR DE ACESSO?](https://www.youtube.com/watch?v=j6x7Qx9AzH0) - [[BASE]] - ... <br>
-[Lei nº 14.967/2024 – Aula 01 - Estatuto da Segurança Privada](https://www.youtube.com/watch?v=hckRK35IDFg) <br>
+[LEI 14.967/24 E DECRETO 13.012/26: ACABOU O VIGIA E O CONTROLADOR DE ACESSO?](https://www.youtube.com/watch?v=j6x7Qx9AzH0) - [[BASE]] - OK <br>
+[Lei nº 14.967/2024 – Aula 01 - Estatuto da Segurança Privada](https://www.youtube.com/watch?v=hckRK35IDFg) - ... <br>
 [Lei nº 14.967/2024 - Aula 02 - Segurança Privada | Questões Inéditas Comentadas](https://www.youtube.com/watch?v=SUGmEHSPYmI) <br>
 [Lei 14.967/24 - Estatuto da Segurança Privada](https://www.youtube.com/playlist?list=PLq_dTqrrG6QIzsJOO-BlSGdoEjCf_UEDD) - [[BASE]] <br>
 [As Principais Mudanças com o Estatuto da Segurança Privada – Lei 14.967/2024](https://www.youtube.com/watch?v=LMJHMD75Y7g) - 2026 <br>
