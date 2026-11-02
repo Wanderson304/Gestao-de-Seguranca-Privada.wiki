@@ -19,22 +19,24 @@
 [Curso de Regulamentação de Empresa de Segrança Privada](https://regula.multicons.com.br/?utm_source=linkbio&utm_medium=bio&utm_campaign=academy&_gl=1*51ui4y*_ga*MTgwODc3MTQxMS4xNzkzMDM1NDI1*_ga_Y2KYRQ532L*czE3OTMwMzU0MjUkbzEkZzEkdDE3OTMwMzU2MDgkajMyJGwwJGgw) <br>
 [Curso como solictar a Carteira de Gestor de Segurança Privada](https://gestor.multicons.com.br/?_gl=1*1u1moi1*_ga*MTgwODc3MTQxMS4xNzkzMDM1NDI1*_ga_Y2KYRQ532L*czE3OTMwMzU0MjUkbzEkZzEkdDE3OTMwMzYxMTIkajI0JGwwJGgw&utm_source=linkbio&utm_medium=bio&utm_campaign=academy) <br>
 
-**Leis**
+**Leis 14967/2024**
 
 [Lei 7.102](https://www.planalto.gov.br/ccivil_03/leis/l7102.htm) - Antiga, foi revogada <br>
 [Lei 14967](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14967.htm) - [[BASE]] - Nova lei do Estatuto da Segurança `Privada<br>
 
-**Decretos**
+**Decreto 13012/2026**
 
-????
+[Documentação oficial decreto 13012/2026](https://www.in.gov.br/en/web/dou/-/decreto-n-13.012-de-9-de-junho-de-2026-711402096) - [[BASE]] <br>
 
-**Portaria**
+**Portaria Nº22/2026**
 
-????
+[Documentação oficial Portaria Nº22/2026](https://www.in.gov.br/web/dou/-/portaria-n-25-cgcsp/dpa/pf-10-de-junho-de-2026-711740998) - [[BASE]] <br>
 
-**Instruções Normativas**
+**Instruções Normativas (IN DG/PF Nº 340/2026)**
 
-????
+[Documentação oficial Instruções Normativas Nº 340/2026](https://www.in.gov.br/web/dou/-/instrucao-normativa-dg/pf-n-340-de-31-de-julho-de-2026-723265818) - [[BASE]] <br>
+
+[Instrução Normativa finaliza a aplicação do Estatuto da Segurança Privada](https://www.youtube.com/watch?v=l-KyRQ8I45k) <br>
 
 
 
