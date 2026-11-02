@@ -27,15 +27,16 @@
 **Decreto 13012/2026**
 
 [Documentação oficial decreto 13012/2026](https://www.in.gov.br/en/web/dou/-/decreto-n-13.012-de-9-de-junho-de-2026-711402096) - [[BASE]] <br>
+[Decreto 13.012/2026: O Que Muda na Prática para Vigilantes e Empresas de Segurança?](https://www.youtube.com/watch?v=xAyiTlaVCP8) <br>
 
 **Portaria Nº22/2026**
 
 [Documentação oficial Portaria Nº22/2026](https://www.in.gov.br/web/dou/-/portaria-n-25-cgcsp/dpa/pf-10-de-junho-de-2026-711740998) - [[BASE]] <br>
+[DECRETO 13.012/26: PORTARIA Nº 22 PUBLICADA - COMO SERÃO OS NOVOS CURSOS DO VIGILANTE](https://www.youtube.com/watch?v=Cvyh8FlA_XQ) <br>
 
 **Instruções Normativas (IN DG/PF Nº 340/2026)**
 
 [Documentação oficial Instruções Normativas Nº 340/2026](https://www.in.gov.br/web/dou/-/instrucao-normativa-dg/pf-n-340-de-31-de-julho-de-2026-723265818) - [[BASE]] <br>
-
 [Instrução Normativa finaliza a aplicação do Estatuto da Segurança Privada](https://www.youtube.com/watch?v=l-KyRQ8I45k) <br>
 
 
