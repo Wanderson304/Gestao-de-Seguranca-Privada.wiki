@@ -13,6 +13,7 @@ Obs: foco na ISO 31000
 [Gestão em Segurança Privada: Tecnologia, Análise de Riscos e Segurança 360° | IntegraCondo](https://www.youtube.com/watch?v=l2tViozoBoY) <br>
 [Um caso prático de Análise de Riscos de Segurança](https://www.youtube.com/watch?v=6sRK6CLa5xI) <br>
 
+[Curso de Análise de Risco Passo a Passo](https://garcgarc.hotmart.host/pagina-de-vendas-270c54be-cf48-4c37-9af9-98e07c18c663) - [[BASE]] <br>
 [Como elaborar um Programa de Gerenciamento de Riscos Ocupacionais](https://cursos.ibragesp.com.br/loja/catalogo/como-elaborar-um-programa-de-gerenciamento-de-riscos-ocupacionais_90/) <br>
 [Elaboração de projetos de análise de risco: ferramentas e estudos de caso](https://cursos.ibragesp.com.br/loja/catalogo/elaboracao-de-projetos-de-analise-de-risco-ferramentas-e-estudos-de-caso_233/) <br>
 [FORMAÇÃO EAR - ESPECIALISTA EM ANÁLISE DE RISCOS](https://www.escolasuperiordeseguranca.com.br/courses/titulacao-ear-especialista-em-analise-de-riscos) <br>
