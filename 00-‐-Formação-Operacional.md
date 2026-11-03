@@ -8,6 +8,7 @@ Associado a [CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/1.0-%E2%80%90-F
 1 - [Curso Vigilante Lider - Teórico](https://rosegcursos.eadplataforma.app/curso/vigilante-lider) <br>
 2 - [Curso  Supervisor de Segurança](https://www.provig.com.br/pt-br/cursos/supervisor-de-seguranca/) <br>
 3 - [Curso  Elaboração de  Projetos e Plano de Segurança](https://rosegtreinamentos.net.br/curso/elaboracao-de-projetos-e-plano-de-seguranca) <br>
+4 - [Analista de Segurança Empresarial](https://rosegtreinamentos.net.br/curso/analista-de-seguranca-empresarial?srsltid=AYCX9vLyVfmi4Ihg0yU8PGRaqpmTaLJIBKxP0-03tAM-Ha6ity3khlDD) - [[BASE]] <br>
 
 4 - [Supervisor de Segurança Privada – Liderança, Estratégia e Gestão Operacional](https://hotmart.com/pt-br/marketplace/produtos/supervisor-de-seguranca-privada-lideranca-estrategia-e-gestao-operacional/X98049098K) <br>
 5 - [Formação Supervisor de Segurança](https://escoladeseguranca.com.br/supervisao-de-seguranca/) - Regulamentado pela PF | Verificar onde fazer<br>
