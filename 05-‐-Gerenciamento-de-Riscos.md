@@ -7,7 +7,7 @@ Associado a [Matriz de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ris
 Obs: foco em PGR (Programa de Gerenciamento  de Risco) <br>
 Obs: foco na ISO 31000 
 
-[Aprenda a Fazer Uma Análise de Risco de Forma Muito Fácil!](https://www.youtube.com/watch?v=LrXLfw9r_7w) - OK <br>
+[Aprenda a Fazer Uma Análise de Risco de Forma Muito Fácil!](https://www.youtube.com/watch?v=LrXLfw9r_7w) - [[BASE]] OK <br>
 [Análise de Risco Patrimonial](https://www.youtube.com/watch?v=A9St08xaNIk) - ... <br>
 [Como Fazer Avaliação de Riscos na Segurança Prívada](https://www.youtube.com/watch?v=AdgUinz85_c) <br>
 [Gestão em Segurança Privada: Tecnologia, Análise de Riscos e Segurança 360° | IntegraCondo](https://www.youtube.com/watch?v=l2tViozoBoY) <br>
