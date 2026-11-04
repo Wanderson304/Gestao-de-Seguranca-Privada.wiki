@@ -8,7 +8,7 @@
 [Webinar - Novo Estatuto da Segurança Privada](https://www.youtube.com/watch?v=d3mdGfH9WLo) - [[BASE]] - OK <br>
 [LEI 14.967/24 E DECRETO 13.012/26: ACABOU O VIGIA E O CONTROLADOR DE ACESSO?](https://www.youtube.com/watch?v=j6x7Qx9AzH0) - [[BASE]] - OK <br>
 [Lei nº 14.967/2024 – Aula 01 - Estatuto da Segurança Privada](https://www.youtube.com/watch?v=hckRK35IDFg) - OK <br>
-[Lei nº 14.967/2024 - Aula 02 - Segurança Privada | Questões Inéditas Comentadas](https://www.youtube.com/watch?v=SUGmEHSPYmI) - 00:34:00 <br>
+[Lei nº 14.967/2024 - Aula 02 - Segurança Privada | Questões Inéditas Comentadas](https://www.youtube.com/watch?v=SUGmEHSPYmI) - 00:50:00 <br>
 [Lei 14.967/24 - Estatuto da Segurança Privada](https://www.youtube.com/playlist?list=PLq_dTqrrG6QIzsJOO-BlSGdoEjCf_UEDD) - [[BASE]] <br>
 [As Principais Mudanças com o Estatuto da Segurança Privada – Lei 14.967/2024](https://www.youtube.com/watch?v=LMJHMD75Y7g) - 2026 <br>
 
