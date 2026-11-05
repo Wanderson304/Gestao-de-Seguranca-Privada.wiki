@@ -16,7 +16,7 @@
 [Material Gratuito - Regulamentação da Segurança Privada](https://www.jus21.com.br/conteudo/material-gratuito-regulamentacao-da-seguranca-privada) <br>
 
 [Curso de Legislação para Segurança Privada](https://www.academyextensao.com.br/curso-de-extensao/legislacao-seguranca-privada/) <br>
-[Curso de Regulamentação de Empresa de Segrança Privada](https://regula.multicons.com.br/?utm_source=linkbio&utm_medium=bio&utm_campaign=academy&_gl=1*51ui4y*_ga*MTgwODc3MTQxMS4xNzkzMDM1NDI1*_ga_Y2KYRQ532L*czE3OTMwMzU0MjUkbzEkZzEkdDE3OTMwMzU2MDgkajMyJGwwJGgw) <br>
+[Curso de Regulamentação de Empresa de Segrança Privada](https://regula.multicons.com.br/?utm_source=linkbio&utm_medium=bio&utm_campaign=academy&_gl=1*51ui4y*_ga*MTgwODc3MTQxMS4xNzkzMDM1NDI1*_ga_Y2KYRQ532L*czE3OTMwMzU0MjUkbzEkZzEkdDE3OTMwMzU2MDgkajMyJGwwJGgw) - Em Observação <br>
 [Curso como solictar a Carteira de Gestor de Segurança Privada](https://gestor.multicons.com.br/?_gl=1*1u1moi1*_ga*MTgwODc3MTQxMS4xNzkzMDM1NDI1*_ga_Y2KYRQ532L*czE3OTMwMzU0MjUkbzEkZzEkdDE3OTMwMzYxMTIkajI0JGwwJGgw&utm_source=linkbio&utm_medium=bio&utm_campaign=academy) <br>
 
 **Leis 14967/2024**
