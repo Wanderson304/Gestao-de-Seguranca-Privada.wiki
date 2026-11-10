@@ -1,6 +1,7 @@
 **Formação Operacional**
 
 Associado a [Defesa Pessoal/ Defesa pessoal](https://github.com/Wanderson304/Seguranca-Pessoal/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-Defesa-pessoal) <br>
+Associado a [Gestão de Sistema de Incedio](https://github.com/Wanderson304/Gestao-de-Sistema-de-Inc-ndio/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/1.0-%E2%80%90-Forma%C3%A7%C3%A3o-inicial) <br>
 
 0 - [CURSO DE NOÇÃO DE GESTÃO DE SEGURANÇA](https://www.youtube.com/playlist?list=PLjF5MBfgs4Pig6Cyq6hyu71YxqEL8C1FA) - OK <br>
