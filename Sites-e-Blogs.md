@@ -5,3 +5,4 @@
 [Abrappe](https://www.abrappe.com.br/) - Associação Brasileira de Prevenção de Perdas <br>
 [Abseg](http://www.abseg.org.br/) - Associação Brasileira de Profissionais de Segurança <br>
 [Escolasuperior de segurança](https://www.escolasuperiordeseguranca.com.br/) - Vários cursos de Gestão <br>
+[Ibragesp](https://cursos.ibragesp.com.br/) - Instituto brasileiro de Gestão e Ensino - [[BASE]] <br>
