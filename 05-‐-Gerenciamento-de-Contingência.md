@@ -1,5 +1,6 @@
 **Gerenciamento de Contingência**
 
+Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [GSI Gestao de Risco/Plano de Contingencia](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Plano-de-Contingencia) <br>
 Associado a [Gestao de Seguranca Privada/Gerenciamento de Crise](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/05-%E2%80%90-Gerenciamento-de-Crise) <br>
 
