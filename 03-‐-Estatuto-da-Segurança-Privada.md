@@ -41,5 +41,10 @@
 [Instrução Normativa finaliza a aplicação do Estatuto da Segurança Privada](https://www.youtube.com/watch?v=l-KyRQ8I45k) <br>
 
 
+**Legislação de Segurança Patrimonial**
+
+????
+
+
 
 
