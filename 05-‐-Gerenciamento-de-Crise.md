@@ -7,7 +7,7 @@ Associado a [Gerenciamento de contigência](https://github.com/Wanderson304/Gest
 [Gestão de Crise: Onde os Bons Marinheiros São Formados](https://www.youtube.com/watch?v=no2mdcvrBUQ) - OK <br>
 [Concurso ALEGO Policial Legislativo: Gestão de Conflitos e Gerenciamento de Crises](https://www.youtube.com/watch?v=s1WxJ4HPJLA) - [[BASE]] - OK <br>
 [Cursos e Treinamentos | Como Elaborar um Plano de Gerenciamento de Crises](https://www.youtube.com/watch?v=RtC_P7z7BOc&t=50s) - OK <br>
-[Gerenciamento de Crises: Atuação dos Profissionais de Segurança Privada](https://www.youtube.com/watch?v=fHwrkfFT4l0) - ... <br>
+[Gerenciamento de Crises: Atuação dos Profissionais de Segurança Privada](https://www.youtube.com/watch?v=fHwrkfFT4l0) - 05:00 <br>
 
 [Curso Gestão de Crise](https://cursos.ibragesp.com.br/loja/catalogo/gerenciamento-de-crise_159/)
 [Curso Gerenciamento de conflitos e crises em ambientes corporativos](https://cursos.ibragesp.com.br/loja/catalogo/gerenciamento-de-conflitos-e-crises-em-ambientes-corporativos_229/) <br>
