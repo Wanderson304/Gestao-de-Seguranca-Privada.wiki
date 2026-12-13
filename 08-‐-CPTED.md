@@ -1,5 +1,7 @@
 **CPTED - Prevenção do crime por meio do desenho ambiental**
 
+Associado a [Arquitetura da Segurança](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/21-%E2%80%90-Arquitetura-da-Seguran%C3%A7a) <br>
+
 [Arquitetura da Segurança - Vamos Falar Sobre CPTED](https://www.youtube.com/watch?v=TQV2vISPUW0) <br>
 [Quintas com Evidências | CPTED: prevenção ao crime através do ambiente urbano](https://www.youtube.com/watch?v=6dCqdaoXsR4) <br>
 [O que é CPTED e por que ele é importante para a segurança pública?](https://mpmt.mp.br/portalcao/news/732/144869/o-que-e-cpted-e-por-que-ele-e-importante-para-a-seguranca-publica) <br>
