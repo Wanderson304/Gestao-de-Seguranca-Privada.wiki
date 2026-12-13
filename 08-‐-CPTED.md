@@ -13,4 +13,6 @@ Associado a [Arquitetura da Segurança](https://github.com/Wanderson304/Gestao-d
 [CPTED (Crime Prevention Through Environmental Design) - Arquitetura da Segurança| Clube da Segurança](https://www.youtube.com/watch?v=IzNSLS2sQTk) <br>
 [Como definir um problema CPTED | Dra. Macarena Rau Vargas | Arquitetura da Segurança](https://www.youtube.com/watch?v=7yngWDk-488) <br>
 
+**Norma ISO 22341:2021**
 
+????
