@@ -11,5 +11,6 @@ Associado a [Arquitetura da Segurança](https://github.com/Wanderson304/Gestao-d
 [CPTED na Prática Parte 1 - Diagnostico e Desenho | Arq. Macarena Rau Vargas no Arquitetura da Segurança](https://www.youtube.com/watch?v=tUH1Y6GljZ0&list=PLjXTjYRW3SMKhFqgulejJeQcpTBaLoL3C&index=27) <br>
 [Masterclass - CPTED Na Prática Parte 2 - Arq. Macarena Rau Vargas | Arquitetura da Segurança](https://www.youtube.com/watch?v=V_fgMUAAH6k) <br>
 [CPTED (Crime Prevention Through Environmental Design) - Arquitetura da Segurança| Clube da Segurança](https://www.youtube.com/watch?v=IzNSLS2sQTk) <br>
+[Como definir um problema CPTED | Dra. Macarena Rau Vargas | Arquitetura da Segurança](https://www.youtube.com/watch?v=7yngWDk-488) <br>
 
 
