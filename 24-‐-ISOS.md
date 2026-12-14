@@ -1,6 +1,6 @@
 **ISOS**
 
-????
+???? <br>
 [Empresa para tirar as certificações](https://grupo5estrelas.com.br/sobre-o-grupo/#certificacoes) <br>
 
 **ISO 31000**
