@@ -6,7 +6,7 @@ Associado a [Gestao de Seguranca Privada/Gerenciamento de Crise](https://github.
 
 Obs: Foco em continuidade do negocio GCN <br>
 
-????
+[Gestão Integrada de Riscos, Compliance e Continuidade de Negócios](https://rosegtreinamentos.net.br/curso/gestao-integrada-de-riscos-compliance-e-continuidade-de-negocios-6accf) <br>
 
 **Outros**
 
