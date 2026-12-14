@@ -1,5 +1,7 @@
 **Certificações**
 
+Associado a [Gestao de Seguranca Privada / ISOS](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/24-%E2%80%90-ISOS) <br>
+
 **ISO 31000**
 
 ???? <br>
