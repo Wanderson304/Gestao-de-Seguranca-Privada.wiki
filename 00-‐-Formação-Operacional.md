@@ -21,7 +21,7 @@ https://mapasdovigilante.vercel.app/?utm_source=FB&utm_campaign=ABO%20(06.11)%7C
 
 8 - [Formação  Mesa de operações e controle operacional](https://cursos.ibragesp.com.br/loja/catalogo/mesa-de-operacoes-e-centro-de-controle-operacional_104/) <br>
 9 - [Formação Gestão Remota de Operações](https://cursos.ibragesp.com.br/loja/catalogo/gestao-remota-de-operacoes_95/) <br>
-10 - [Curso  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
+10 - [Formação  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
 11 - [Formação Supervisor Operacional](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-operacional_231/) <br>
 12 - [Formação Coordenador Operacional](https://cursos.ibragesp.com.br/loja/catalogo/coordenador-operacional_234/) - [[BASE]] <br>
 13 - [Gestão Avançada](https://cursos.ibragesp.com.br/loja/catalogo/gestao-avancada_257/) <br>
