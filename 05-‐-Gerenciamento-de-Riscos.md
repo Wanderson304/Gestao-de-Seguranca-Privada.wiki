@@ -12,6 +12,7 @@ Obs: foco na ISO 31000
 [Como Fazer Avaliação de Riscos na Segurança Prívada](https://www.youtube.com/watch?v=AdgUinz85_c) - ... <br>
 [Gestão em Segurança Privada: Tecnologia, Análise de Riscos e Segurança 360° | IntegraCondo](https://www.youtube.com/watch?v=l2tViozoBoY) <br>
 [Um caso prático de Análise de Riscos de Segurança](https://www.youtube.com/watch?v=6sRK6CLa5xI) <br>
+[ESTATUTO DA SEGURANÇA PRIVADA NO GERENCIAMENTO DE RISCOS | LEI Nº 14.967/2024](https://www.youtube.com/watch?v=7nz2f03bkdM) <br>
 
 [Curso de Análise de Risco Passo a Passo](https://garcgarc.hotmart.host/pagina-de-vendas-270c54be-cf48-4c37-9af9-98e07c18c663) - [[BASE]] <br>
 [Como elaborar um Programa de Gerenciamento de Riscos Ocupacionais](https://cursos.ibragesp.com.br/loja/catalogo/como-elaborar-um-programa-de-gerenciamento-de-riscos-ocupacionais_90/) <br>
