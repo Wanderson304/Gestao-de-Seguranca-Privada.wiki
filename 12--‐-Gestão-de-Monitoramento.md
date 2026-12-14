@@ -9,3 +9,6 @@ Associado [Operação de CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/4.0
 5 - [Supervisor de Monitoramento Eletrônico](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-de-monitoramento-eletronico_130/) - [[BASE]] <br>
 
 
+**Monitoramento Veicular**
+
+[Introdução ao Monitoramento e Rastreamento Veicular](http://rosegtreinamentos.net.br/curso/introducao-ao-monitoramento-e-rastreamento-veicular-65417dac44671) <br>
