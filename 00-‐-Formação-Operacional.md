@@ -24,6 +24,10 @@ https://mapasdovigilante.vercel.app/?utm_source=FB&utm_campaign=ABO%20(06.11)%7C
 10 - [Curso  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
 11 - [Formação Supervisor Operacional](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-operacional_231/) <br>
 12 - [Formação Coordenador Operacional](https://cursos.ibragesp.com.br/loja/catalogo/coordenador-operacional_234/) - [[BASE]] <br>
+11 - []() <br>
+11 - []() <br>
+11 - []() <br>
+00 - [Gestão Avançada](https://cursos.ibragesp.com.br/loja/catalogo/gestao-avancada_257/) <br>
 
 **Outros**
 
