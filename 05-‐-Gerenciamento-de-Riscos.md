@@ -8,8 +8,8 @@ Obs: foco em PGR (Programa de Gerenciamento  de Risco) <br>
 Obs: foco na ISO 31000 
 
 [Aprenda a Fazer Uma Análise de Risco de Forma Muito Fácil!](https://www.youtube.com/watch?v=LrXLfw9r_7w) - [[BASE]] - OK <br>
-[Análise de Risco Patrimonial](https://www.youtube.com/watch?v=A9St08xaNIk) - OK <br>
-[Como Fazer Avaliação de Riscos na Segurança Prívada](https://www.youtube.com/watch?v=AdgUinz85_c) - ... <br>
+[Análise de Risco Patrimonial](https://www.youtube.com/watch?v=A9St08xaNIk) - [[BASE]] - OK <br>
+[Como Fazer Avaliação de Riscos na Segurança Prívada](https://www.youtube.com/watch?v=AdgUinz85_c) [[BASE]] - ... <br>
 [Gestão em Segurança Privada: Tecnologia, Análise de Riscos e Segurança 360° | IntegraCondo](https://www.youtube.com/watch?v=l2tViozoBoY) <br>
 [Um caso prático de Análise de Riscos de Segurança](https://www.youtube.com/watch?v=6sRK6CLa5xI) <br>
 [ESTATUTO DA SEGURANÇA PRIVADA NO GERENCIAMENTO DE RISCOS | LEI Nº 14.967/2024](https://www.youtube.com/watch?v=7nz2f03bkdM) <br>
