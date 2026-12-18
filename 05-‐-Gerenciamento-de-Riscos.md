@@ -23,3 +23,4 @@ Obs: foco na ISO 31000
 **Outros**
 
 [Documentação exemplo de Matriz de Riscos](https://www.gov.br/transportes/pt-br/centrais-de-conteudo/170609-matriz-de-riscos-v1-1-pdf) <br>
+[Análise de risco na segurança patrimonial: tudo o que você precisa saber](https://www.grupoiron.com/blog/analise-de-risco-na-seguranca-patrimonial/) <BR>
