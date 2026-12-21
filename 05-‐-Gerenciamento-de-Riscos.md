@@ -7,7 +7,7 @@ Associado a [Matriz de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ris
 Obs: foco em PGR (Programa de Gerenciamento  de Risco) <br>
 Obs: foco na ISO 31000 
 
-[KIT DE PLANILHA DE GESTÃO DE RISCO](https://www.eplanilhas.com.br/planilha-de-risco-na-seguranca-patrimonial/?t=adw_link&gad_source=1&gad_campaignid=23510525935&gbraid=0AAAAADptMeFgNMRtokZXm3jduCTg7YZP1&gclid=CjwKCAiAuaPZBhBXEiwAYNuvuqG8mFoue44YHiRITHrEve-gJq6dQnSMc65Gb90vZ1v6RJY5f4jishoCFtIQAvD_BwE#comprar) <br>
+[KIT DE PLANILHA DE GESTÃO DE RISCO](https://www.eplanilhas.com.br/planilha-de-risco-na-seguranca-patrimonial/?t=adw_link&gad_source=1&gad_campaignid=23510525935&gbraid=0AAAAADptMeFgNMRtokZXm3jduCTg7YZP1&gclid=CjwKCAiAuaPZBhBXEiwAYNuvuqG8mFoue44YHiRITHrEve-gJq6dQnSMc65Gb90vZ1v6RJY5f4jishoCFtIQAvD_BwE#comprar) - [[COMPRAR]] <br>
 
 [Aprenda a Fazer Uma Análise de Risco de Forma Muito Fácil!](https://www.youtube.com/watch?v=LrXLfw9r_7w) - [[BASE]] - OK <br>
 [Análise de Risco Patrimonial](https://www.youtube.com/watch?v=A9St08xaNIk) - [[BASE]] - OK <br>
