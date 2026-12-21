@@ -14,7 +14,7 @@
 2 - [Pós-graduação em Engenharia e Gerenciamento da Manutenção](https://uniunica.edu.br/pos-graduacao/engenharias/engenharia-e-gerenciamento-de-manutencao-500-500) <br>
 3 - [Pós-graduação em Engenharia de Segurança Contra Incêndio e Pânico](https://institutolibano.com/pos-graduacao/engenharia/curso/engenharia-de-seguranca-contra-incendio-e-panico?utm_source=google-03&utm_medium=02&utm_campaign=174&utm_term=pq&gad_source=1&gad_campaignid=23276797115&gbraid=0AAAAACet_EE9MRsk-zdI-eeuJGkqyzBEz&gclid=CjwKCAjwn67VBhBnEiwAXUIN1bI1kWK6V4F8PHLYABE4-wn-l0j7ZcbEYkqNwtJvBOi3YMxDyRhGnxoCkpsQAvD_BwE) <br>
 4 - [MBA Executivo em Gerenciamento de Crises](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-executivo-em-gerenciamento-de-crises) <br>
-5 - [MBA Executivo em Segurança Privada: Safety e Security](https://www.facuminas.com.br/pos-graduacao/mba/mba-executivo-em-seguranca-privada-safety-e-security) <br>
+5 - [MBA Executivo em Segurança Privada: Safety e Security](https://www.facuvale.com.br/pos-graduacao/negocios-administracao-e-direito/mba-executivo-em-seguranca-privada-safety-e-security-18382) <br>
 6 - [MBA EM GESTÃO DE FACILITIES](https://www.facuvale.com.br/pos-graduacao/negocios-administracao-e-direito/mba-em-gestao-de-facilities-18784) <br>
 
 **Anotações**
