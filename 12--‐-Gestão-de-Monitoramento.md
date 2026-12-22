@@ -1,7 +1,8 @@
 **Gestão de Monitoramento**
 
-Associado [Operação de CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/4.0-%E2%80%90-Opera%C3%A7%C3%A3o-de-CFTV) <br>
+Associado a [Operação de CFTV](https://github.com/Wanderson304/SGI-CFTV/wiki/4.0-%E2%80%90-Opera%C3%A7%C3%A3o-de-CFTV) <br>
 Associado a [Rastreamento](https://github.com/Wanderson304/SGI-CFTV/wiki/7.0-%E2%80%90-Rastreamento) <br>
+Associado a [Gestão de Monitoramento CCO](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/12-%E2%80%90-Gest%C3%A3o-de-Monitoramento-CCO) <br>
 
 1 - [Curso completo de monitoramento e CFTV](https://www.youtube.com/watch?v=_h2Czv2YBeY) - OK <br>
 2 - [Monitoramento de CFTV (Operação na prática)](https://www.udemy.com/course/monitoramento-de-cftv-operacao-na-pratica/?srsltid=AfmBOoo_aaAvLvAanWajh7__IHlKg86d1QqhWv2G9g_yY0bb-ZLz6G9P&couponCode=CP260518ALMXLD) <br>
