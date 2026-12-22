@@ -1,6 +1,6 @@
 **Políticas de Segurança**
 
-Associado a [Protocolos de Segurança](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/04-%E2%80%90-Protocolos-de-Seguran%C3%A7a) <br>
+Associado a [Protocolos de Segurança](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/04-%E2%80%90-Protocolos-e-procedimento-de-Seguran%C3%A7a) <br>
 
 [Políticas de Segurança Patrimonial - Conceitos, Objetivos e Diretrizes](https://www.linkedin.com/pulse/pol%C3%ADticas-de-seguran%C3%A7a-patrimonial-conceitos-e-cra-mba-pfso/) <br>
 [Política de Segurança Privada e Proteção Patrimonial](https://grupo5estrelas.com.br/politica-de-seguranca-privada-e-protecao-patrimonial/) <br>
