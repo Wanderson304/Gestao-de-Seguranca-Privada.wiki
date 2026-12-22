@@ -23,7 +23,7 @@ https://mapasdovigilante.vercel.app/?utm_source=FB&utm_campaign=ABO%20(06.11)%7C
 9 - [Formação Gestão Remota de Operações](https://cursos.ibragesp.com.br/loja/catalogo/gestao-remota-de-operacoes_95/) <br>
 10 - [Formação  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
 11 - [Formação Supervisor Operacional](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-operacional_231/) <br>
-11 - [Formação Supervisor CCO e SOC](https://hotmart.com/pt-br/marketplace/produtos/formacao-supervisor-cco-e-soc/F106865442T <br>
+11 - [Formação Supervisor CCO e SOC](https://hotmart.com/pt-br/marketplace/produtos/formacao-supervisor-cco-e-soc/F106865442T) <br>
 12 - [Formação Coordenador Operacional](https://cursos.ibragesp.com.br/loja/catalogo/coordenador-operacional_234/) - [[BASE]] <br>
 13 - [Gestão Avançada](https://cursos.ibragesp.com.br/loja/catalogo/gestao-avancada_257/) <br>
 
