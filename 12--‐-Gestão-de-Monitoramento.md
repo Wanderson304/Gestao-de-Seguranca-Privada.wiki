@@ -11,6 +11,8 @@ Associado a [Gestão de Monitoramento CCO](https://github.com/Wanderson304/Gesta
 5 - [Supervisor de Monitoramento Eletrônico](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-de-monitoramento-eletronico_130/) - [[BASE]] <br>
 6 - [Formação de Supervisor de Monitoramento de Sistema Eletrônico de Segurança](https://cavig.com.br/formacao-de-supervisor-de-monitoramento-de-sistema-eletronico-de-seguranca/) - [[BASE]] <br>
 
+Siga para [Formação Operacional](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Operacional) <br>
+
 **Outros**
 
 [Boas Práticas para Supervisão e Gerenciamento de Centrais de Monitoramento](https://www.haresconsultoria.com.br/servico/gestao-e-supervisao-de-central-de-monitoramento-e-controle/) <br>
