@@ -1,4 +1,4 @@
-**Protocolos de Segurança**
+**Protocolos/procedimento de Segurança**
 
 Obs: Ação e procedimento para seguir de acordo com cada situação
 
