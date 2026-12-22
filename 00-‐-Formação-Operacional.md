@@ -20,6 +20,7 @@ https://mapasdovigilante.vercel.app/?utm_source=FB&utm_campaign=ABO%20(06.11)%7C
 7 - [Estudos avançados em Gestão de Segurança e Facilities](https://cursos.ibragesp.com.br/loja/catalogo/estudos-avancados-em-gestao-de-seguranca-e-facilities_225/) - [[BASE]] <br>
 
 8 - [Formação  Mesa de operações e controle operacional](https://cursos.ibragesp.com.br/loja/catalogo/mesa-de-operacoes-e-centro-de-controle-operacional_104/) <br>
+8 - [Formação gestão de Monitoramento](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/12--%E2%80%90-Gest%C3%A3o-de-Monitoramento) <br>
 9 - [Formação Gestão Remota de Operações](https://cursos.ibragesp.com.br/loja/catalogo/gestao-remota-de-operacoes_95/) <br>
 10 - [Formação  Planejamento operacional](https://cursos.ibragesp.com.br/loja/catalogo/planejamento-operacional_163/) <br>
 11 - [Formação Supervisor Operacional](https://cursos.ibragesp.com.br/loja/catalogo/supervisor-operacional_231/) <br>
